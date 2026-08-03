@@ -1,0 +1,6 @@
+{
+  "name": "مدیریت شارژ ساختمان",
+  "description": "برنامه هوشمند و بومی برای مدیریت واحدها، ثبت پرداخت‌های شارژ و پیگیری هزینه‌های ساختمان",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

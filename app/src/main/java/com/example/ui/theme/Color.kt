@@ -1,0 +1,43 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Theme - Vibrant Palette (Purple/Violet)
+val VibrantPrimary = Color(0xFF6750A4)
+val VibrantOnPrimary = Color(0xFFFFFFFF)
+val VibrantPrimaryContainer = Color(0xFFEADDFF)
+val VibrantOnPrimaryContainer = Color(0xFF21005D)
+val VibrantSecondary = Color(0xFF625B71)
+val VibrantOnSecondary = Color(0xFFFFFFFF)
+val VibrantSecondaryContainer = Color(0xFFE8DEF8)
+val VibrantOnSecondaryContainer = Color(0xFF1D192B)
+val VibrantBackground = Color(0xFFFEF7FF)
+val VibrantOnBackground = Color(0xFF1D1B20)
+val VibrantSurface = Color(0xFFFEF7FF)
+val VibrantOnSurface = Color(0xFF1D1B20)
+val VibrantSurfaceVariant = Color(0xFFF3EDF7)
+val VibrantOnSurfaceVariant = Color(0xFF49454F)
+val VibrantOutline = Color(0xFFCAC4D0)
+
+// Dark Theme - Vibrant Palette (Purple/Violet)
+val VibrantDarkPrimary = Color(0xFFD0BCFF)
+val VibrantDarkOnPrimary = Color(0xFF381E72)
+val VibrantDarkPrimaryContainer = Color(0xFF4F378B)
+val VibrantDarkOnPrimaryContainer = Color(0xFFEADDFF)
+val VibrantDarkSecondary = Color(0xFFCCC2DC)
+val VibrantDarkOnSecondary = Color(0xFF332D41)
+val VibrantDarkSecondaryContainer = Color(0xFF4A4458)
+val VibrantDarkOnSecondaryContainer = Color(0xFFE8DEF8)
+val VibrantDarkBackground = Color(0xFF141218)
+val VibrantDarkOnBackground = Color(0xFFE6E1E5)
+val VibrantDarkSurface = Color(0xFF141218)
+val VibrantDarkOnSurface = Color(0xFFE6E1E5)
+val VibrantDarkSurfaceVariant = Color(0xFF49454F)
+val VibrantDarkOnSurfaceVariant = Color(0xFFCAC4D0)
+val VibrantDarkOutline = Color(0xFF938F99)
+
+// Status Colors
+val ColorSuccess = Color(0xFF2E7D32)
+val ColorWarning = Color(0xFFEF6C00)
+val ColorError = Color(0xFFB3261E)
+val ColorInfo = Color(0xFF2196F3)
